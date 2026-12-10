@@ -32,7 +32,7 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-Buka `http://localhost:8501`, unggah `Egg_Production_csv.xlsx`, biarkan nomor baris `16,24,46,10,34`, lalu klik **Hitung MAUT**. Hasil yang diharapkan: alternatif **A4** peringkat 1 dengan Vi = 0,6355.
+Buka `http://localhost:8501`, unggah `Egg_Production.xlsx`, biarkan nomor baris `16,24,46,10,34`, lalu klik **Hitung MAUT**. Hasil yang diharapkan: alternatif **A4** peringkat 1 dengan Vi = 0,6355.
 
 ## Struktur Berkas
 
@@ -41,7 +41,7 @@ Buka `http://localhost:8501`, unggah `Egg_Production_csv.xlsx`, biarkan nomor ba
 | `app.py` | Antarmuka Streamlit (input, pengaturan kriteria, tampilan hasil) |
 | `maut.py` | Fungsi `hitung_maut` (utilitas, terbobot, Vi) |
 | `requirements.txt` | Daftar pustaka |
-| `Egg_Production_csv.xlsx` | Data (hasil perapian dari dataset Kaggle) |
+| `Egg_Production.xlsx` | Data (hasil perapian dari dataset Kaggle) |
 
 ## Dataset
 
